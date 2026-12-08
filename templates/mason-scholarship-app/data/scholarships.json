@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:05:39Z",
+  "generatedAt": "2026-12-08T10:06:14Z",
   "student": {
     "name": "Mason",
     "school": "Howard University",
@@ -1239,10 +1239,10 @@
         "Sophomore standing at a Historically Black College or University (Howard qualifies)",
         "Up to 20 awards per cycle, up to $5,000 each (per aggregator listings)",
         "Recipients complete a nine-week paid summer internship with AllianceBernstein",
-        "Specific GPA, citizenship, and major requirements not captured in search results \u2014 confirm directly before applying"
+        "Finance is explicitly named among eligible majors (alongside accounting, business administration, economics, and others) per Fastweb's listing \u2014 citizenship requirements still not captured in search results"
       ],
       "deadline": null,
-      "deadlineNote": "New for this update (found Nov 20, 2026). Verified as a real, distinct program via two independent aggregators (Fastweb, listing id 179198; Mos.com), both describing the same HBCU-sophomore/$5,000/nine-week-paid-internship structure. Fastweb currently marks the scholarship 'not currently active' with a passed deadline, and no 2026-2027 posting or official AllianceBernstein program page (separate from its general student-careers page) was found this round \u2014 left deadline null per the never-fabricate rule. Do not confuse with the already-tracked Wellington Management HBCU Scholars Program, a different firm's similarly-structured award. Recommend checking AllianceBernstein's student careers page periodically or contacting the firm directly to ask about the next cohort's timing and eligibility details. Re-checked Nov 21, 2026: same Fastweb listing (#179198), still marked inactive/expired with no year given; no official AllianceBernstein program page or newer cycle found. No change.",
+      "deadlineNote": "New for this update (found Nov 20, 2026). Verified as a real, distinct program via two independent aggregators (Fastweb, listing id 179198; Mos.com), both describing the same HBCU-sophomore/$5,000/nine-week-paid-internship structure. Fastweb currently marks the scholarship 'not currently active' with a passed deadline, and no 2026-2027 posting or official AllianceBernstein program page (separate from its general student-careers page) was found this round \u2014 left deadline null per the never-fabricate rule. Do not confuse with the already-tracked Wellington Management HBCU Scholars Program, a different firm's similarly-structured award. Recommend checking AllianceBernstein's student careers page periodically or contacting the firm directly to ask about the next cohort's timing and eligibility details. Re-checked Nov 21, 2026: same Fastweb listing (#179198), still marked inactive/expired with no year given; no official AllianceBernstein program page or newer cycle found. No change. Updated Dec 8, 2026: re-surfaced the same Fastweb listing (#179198) with its full eligible-majors list spelled out \u2014 accounting, business administration, computer science, cybersecurity, economics, engineering, finance, liberal arts, management, marketing, math, or supply chain management \u2014 explicitly confirming Finance (not just general \"business\") qualifies. Still marked inactive/expired with no 2026-2027 posting found; deadline stays null.",
       "applyUrl": "https://www.alliancebernstein.com/corporate/en/careers/students.html",
       "category": "howard-hbcu"
     },
