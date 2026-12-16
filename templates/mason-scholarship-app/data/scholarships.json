@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:05:49Z",
+  "generatedAt": "2026-12-16T10:15:00Z",
   "student": {
     "name": "Mason",
     "school": "Howard University",
@@ -98,8 +98,8 @@
         "Demonstrated unmet financial need per FAFSA",
         "Apply through the UNCF online application portal"
       ],
-      "deadline": "2026-12-15",
-      "deadlineNote": "Updated Nov 8, 2026: UNCF's own 'Scholarships for December' listing page now cites this (still titled '2025-2026 Procter & Gamble HBCYOU Scholarship Program') as closing Dec 12, not Dec 15 as previously tracked \u2014 a one-source, three-day discrepancy, and no 2026-2027-specific posting was found. Lowered confidence slightly; Dec 15, 2026 is kept as the estimate since it's still the better-corroborated multi-cycle pattern, but confirm the exact day (12th vs 15th) directly on the UNCF portal once it opens for this cycle (uncf.org direct access blocked this session).",
+      "deadline": "2027-12-15",
+      "deadlineNote": "Updated Dec 16, 2026: the Dec 15, 2026 estimate tracked here has now passed with no 2026-2027-cycle-specific deadline ever confirmed \u2014 a fresh search today again found only prior-cycle dates (Dec 31, 2024; a Dec-2025-dated snippet citing Dec 15, 2025) and UNCF's own current 'Scholarships for December' roundup page, which lists several other 2026-2027 awards closing Dec 31 but does not mention HBCYOU by name, so it's unclear whether this cycle is still running under a different posting or hasn't opened yet. Moved the estimate forward one year to Dec 15, 2027 on the standing recurring-December pattern; recheck opportunities.uncf.org starting this run's successor sessions, and note that if HBCYOU is folded into the Dec 31-closing 2026-2027 roundup instead, the live deadline could actually be sooner than this estimate. Prior note retained: Updated Nov 8, 2026: UNCF's own 'Scholarships for December' listing page now cites this (still titled '2025-2026 Procter & Gamble HBCYOU Scholarship Program') as closing Dec 12, not Dec 15 as previously tracked \u2014 a one-source, three-day discrepancy, and no 2026-2027-specific posting was found. Lowered confidence slightly; Dec 15, 2026 is kept as the estimate since it's still the better-corroborated multi-cycle pattern, but confirm the exact day (12th vs 15th) directly on the UNCF portal once it opens for this cycle (uncf.org direct access blocked this session).",
       "applyUrl": "https://opportunities.uncf.org/s/program-landing-page",
       "category": "howard-hbcu"
     },
@@ -737,8 +737,8 @@
         "Strong academic record and demonstrated leadership experience",
         "Essay on career aspirations and how the scholarship would help"
       ],
-      "deadline": "2026-12-15",
-      "deadlineNote": "New for this update (found Oct 9, 2026). The inaugural cycle's deadline was Dec 15, 2025 (winner announced Jan 15, 2026). Since the program only launched in 2025, Dec 15, 2026 is a single-cycle estimate for a second annual round rather than a confirmed multi-year pattern \u2014 verify at momentumadvisorsscholarship.com before relying on it.",
+      "deadline": "2027-12-15",
+      "deadlineNote": "Updated Dec 16, 2026: the Dec 15, 2026 single-cycle estimate has now passed with no second-cycle date ever confirmed. A fresh search today found a newer press release describing Momentum Advisors \"establish[ing] a national scholarship initiative to cultivate next-generation finance leaders\" (via Barchart, openPR, newsfilecorp) that appears to be either an expansion or rebrand of this program \u2014 it states applications are open through the official portal but does not give a specific deadline in any search snippet found. It's unclear whether this national initiative is a new open cycle of this same scholarship or a distinct program; momentumadvisorsscholarship.com remains unreachable via direct fetch this session, consistent with every prior session. Moved the estimate forward one year to Dec 15, 2027 on the single prior data point: verify directly at momentumadvisorsscholarship.com, and specifically check whether the \"national scholarship initiative\" press release represents an already-open, undated current cycle Mason could apply to now. Prior note retained: New for this update (found Oct 9, 2026). The inaugural cycle's deadline was Dec 15, 2025 (winner announced Jan 15, 2026). Since the program only launched in 2025, Dec 15, 2026 is a single-cycle estimate for a second annual round rather than a confirmed multi-year pattern \u2014 verify at momentumadvisorsscholarship.com before relying on it.",
       "applyUrl": "https://momentumadvisorsscholarship.com",
       "category": "finance-major"
     },
