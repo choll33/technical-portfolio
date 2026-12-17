@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:15:00Z",
+  "generatedAt": "2026-12-17T10:07:00Z",
   "student": {
     "name": "Mason",
     "school": "Howard University",
@@ -1291,6 +1291,38 @@
       "deadlineNote": "New for this update (found Nov 22, 2026). Confirmed real via UNCF's own site (uncf.org) and Howard's news site (thedig.howard.edu), plus corroborating coverage (Diverse: Issues in Higher Education, Black Enterprise, AfroTech, HBCU Buzz) describing the program's structure, funding, and Howard's role as a launch school. UNCF's own language says institutions (not individual students) apply to join the program or its grant structure, and search results did not surface a student-facing sign-up page, GPA requirement, or deadline \u2014 this looks like a curriculum-embedded cohort program rather than a standalone scholarship application, similar in kind to the already-tracked AltFinance Fellowship and HPS Partners Endowed Scholars Program. Contact: Shawn Thomas, UNCF director of investment leadership programs, or Howard's HPS Center for Financial Excellence (HPS-CFE@howard.edu) \u2014 ask whether Mason can join as a rising sophomore or whether it's limited to a specific finance track/cohort.",
       "applyUrl": "https://uncf.org/annual-report-2025/project-acclaim-launches-to-strengthen-hbcu-students-pathways-into-financial-services",
       "category": "howard-hbcu"
+    },
+    {
+      "id": "tmcf-keith-johnson-memorial",
+      "organization": "TMCF | Keith R. Johnson Memorial Scholarship (Thurgood Marshall College Fund)",
+      "description": "A need-based TMCF award open to full-time undergraduates (and part-time graduate students) at any TMCF member HBCU, in any major, with four scholars receiving $10,625 each in the most recently confirmed cycle. Open to all majors, so Finance qualifies, with the same video-application format used by several other TMCF sponsor awards already tracked here.",
+      "requirements": [
+        "Full-time undergraduate (or at least part-time graduate student) at a TMCF member HBCU (Howard qualifies)",
+        "Minimum 2.5 cumulative GPA per aggregator listings (unverified directly on tmcf.org)",
+        "Demonstrated financial need; FAFSA on file",
+        "Open to all majors, no class-year restriction found",
+        "Online application plus a two-minute video response and a professional photo"
+      ],
+      "deadline": "2027-07-17",
+      "deadlineNote": "New for this update (found Dec 17, 2026). The 2026-2027 cycle's confirmed deadline was July 17, 2026 (already closed), per TMCF's own page and aggregators (Fastweb, AccessScholarships) \u2014 the same July 17 date as the already-tracked TMCF | FedEx HBCU Scholarship, suggesting several TMCF sponsor awards share a mid-July wave. July 17, 2027 is used as a best estimate for the next cycle on that basis. Like the already-tracked Enterprise Access HBCU, McDonald's, and Molson Coors entries, this is a separate, all-majors sponsor award within the broader TMCF Open Scholarships Portal, called out on its own because it has independently corroborated eligibility and award details. tmcf.org itself remains blocked from direct fetch this session \u2014 confirm directly on the portal before applying.",
+      "applyUrl": "https://tmcf.org/open-scholarships/",
+      "category": "howard-hbcu"
+    },
+    {
+      "id": "cardrates-financial-futures",
+      "organization": "CardRates.com Financial Futures Scholarship",
+      "description": "A $1,000 scholarship from CardRates.com (a consumer financial-education site) for students majoring in business, accounting, finance, mathematics, management, or a related personal-finance field, open to both high school seniors and current college students with no class-year restriction found \u2014 a clean national match for Mason's major and GPA. Widely cross-listed in official university financial-aid scholarship databases (Washington State, DePaul, St. Thomas, and others), supporting its legitimacy.",
+      "requirements": [
+        "U.S. resident; high school senior or current college student (no class-year restriction found)",
+        "Major in business, accounting, finance, mathematics, management, or a related personal-finance field (finance qualifies)",
+        "Minimum 3.5 GPA \u2014 Mason's 3.7 clears this",
+        "Essay required: \"In 10 years, how do you see yourself impacting the finance industry?\"",
+        "Official transcript required; submit via email or mail per the current instructions on cardrates.com/scholarship"
+      ],
+      "deadline": "2027-07-31",
+      "deadlineNote": "New for this update (found Dec 17, 2026). The 2026 cycle's deadline was July 31, 2026 (already closed, winners announced Aug 31, 2026) \u2014 this July 31 date has been consistent across multiple recent years per aggregator and university financial-aid listings, so July 31, 2027 is used as a reasonably confident estimate for the next cycle. Submission details (email vs. mail, exact address) vary across secondhand listings \u2014 confirm the current process directly at cardrates.com/scholarship before applying.",
+      "applyUrl": "https://www.cardrates.com/scholarship/",
+      "category": "finance-major"
     },
     {
       "id": "uncf-toyota-scholars",
