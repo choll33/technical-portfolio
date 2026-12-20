@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:07:00Z",
+  "generatedAt": "2026-12-20T10:07:00Z",
   "student": {
     "name": "Mason",
     "school": "Howard University",
@@ -1338,6 +1338,66 @@
       "deadline": "2027-03-02",
       "deadlineNote": "New for this update (found Nov 23, 2026). The 2025-2026 cycle's confirmed deadline (per UNCF's own page and its FAQ) was March 2, 2026, now closed. A Niche/Scholarships.com listing separately cites March 2, 2027 for the apparent next cycle, which lines up with a clean annual same-month/day recurring pattern, so it's used here as a best estimate \u2014 but this specific date was not independently corroborated on UNCF's own page this round, so confirm directly at uncf.org/programs/uncf-toyota-scholars-program before applying. uncf.org and scholarships.uncf.org remain blocked from direct fetch this session, consistent with every prior session.",
       "applyUrl": "https://uncf.org/programs/uncf-toyota-scholars-program",
+      "category": "howard-hbcu"
+    },
+    {
+      "id": "jpmorgan-wealth-management-hbcu-uncf",
+      "organization": "J.P. Morgan Wealth Management HBCU Scholarship (via UNCF)",
+      "description": "A UNCF-administered scholarship launched by J.P. Morgan Wealth Management in 2021 for students interested in financial planning/advising careers, offering up to $7,000 plus potential summer internship placements. Howard has been on the eligible-school list since the program's 2021 launch (expanded from 11 to 17 to 19 HBCUs over time), and later cycles opened eligibility to sophomores, but the program was originally announced as a five-year, through-2025 commitment and no 2026-2027 cycle was found in this round's searches.",
+      "requirements": [
+        "Full-time undergraduate at one of the program's eligible HBCUs (Howard has been listed since the 2021 launch)",
+        "Interest in financial planning/wealth management career path",
+        "Sophomore standing confirmed eligible in at least one past cycle (eligibility has varied by year \u2014 some cycles targeted rising first-years specifically)",
+        "Apply through the UNCF online scholarship portal when the cycle is open"
+      ],
+      "deadline": null,
+      "deadlineNote": "New for this update (found Dec 20, 2026). Confirmed real and Howard-eligible via UNCF's and J.P. Morgan's own 2021-2022 press releases, but the program was explicitly announced as awarding 75 scholarships annually for five years, for a stated total of 375 scholarships through 2025 \u2014 the most recent confirmed application window found was Feb 14\u2013Apr 11, 2024. No 2025-2026 or 2026-2027 cycle, renewal announcement, or discontinuation notice was found either way in this round. Left deadline null given the real possibility the five-year commitment has concluded; verify current status directly at scholarships.uncf.org before investing time, and recheck in a future round for any renewal announcement.",
+      "applyUrl": "https://scholarships.uncf.org",
+      "category": "howard-hbcu"
+    },
+    {
+      "id": "goldman-market-madness-hbcu",
+      "organization": "Goldman Sachs Market Madness: HBCU Possibilities Program",
+      "description": "A semester-long (roughly January\u2013April), mostly virtual finance curriculum and case-study competition for first- and second-year students at a set of partner HBCUs, run by Goldman Sachs with cohorts selected from 400+ applicants. Howard has confirmed participation since the inaugural 2021 cohort (40 Howard students selected) and a Howard team later won a $1 million grand prize in the competition, making this a strong, verified HBCU-specific match for Mason's exact class year.",
+      "requirements": [
+        "First- or second-year undergraduate at a participating HBCU (Howard confirmed as a participating school)",
+        "Roughly 3\u20134 hours/week virtual time commitment over the semester-long program (Jan\u2013Apr in recent cycles)",
+        "No fixed GPA or major restriction found; interest in markets/finance is the practical fit",
+        "Program culminates in a team case-study competition; some participants have received a stipend (reported up to $10,000 in some cycles) and winning teams' schools have received large grants ($500K\u2013$1M)"
+      ],
+      "deadline": null,
+      "deadlineNote": "New for this update (found Dec 20, 2026). Confirmed real and Howard-specific via Goldman Sachs's own program page and press releases, plus Howard's own news site (thedig.howard.edu) covering both the inaugural 40-student Howard cohort and a later Howard team's $1M competition win. Past cycles' application deadlines have clustered in early-to-mid November ahead of a January program start (e.g., Nov 15 for an early cohort; Nov 7 for the 2024 cohort) \u2014 if that pattern held this year, the window for the Jan\u2013Apr 2027 cohort may have already closed in November 2026, before this tracker could catch it live. No 2026-2027-specific deadline was confirmed either way. Mason should check goldmansachs.com/careers/students/programs-and-internships/americas/market-madness-hbcu-possibilities immediately to see if applications are still open, and if not, watch for the next cycle's posting around fall 2027 (his last eligible year as a second-year student, assuming he doesn't advance to junior standing by then).",
+      "applyUrl": "https://www.goldmansachs.com/careers/students/programs-and-internships/americas/market-madness-hbcu-possibilities",
+      "category": "howard-hbcu"
+    },
+    {
+      "id": "ea-madden-scholarship-uncf",
+      "organization": "EA Madden Scholarship Program (Electronic Arts, via UNCF)",
+      "description": "A UNCF-administered scholarship from Electronic Arts (tied to the Madden NFL franchise) awarding up to $12,000 each to 24 students (3 per school) across 8 named HBCUs, including Howard, plus an all-expenses-paid trip to EA Orlando. Open to freshmen, sophomores, and juniors with business listed among eligible majors \u2014 a genuine Howard-specific match for Mason's class year, though confirmation that Finance specifically (not just general Business) qualifies is still needed.",
+      "requirements": [
+        "Full-time undergraduate at one of 8 named partner HBCUs, including Howard (3 recipients selected per school)",
+        "Freshman, sophomore, or junior standing",
+        "Minimum 2.5 GPA \u2014 Mason's 3.7 clears this comfortably",
+        "Business listed among eligible majors (confirm Finance specifically qualifies)",
+        "Resume and roughly 500-word essay; apply via the UNCF online scholarship portal"
+      ],
+      "deadline": null,
+      "deadlineNote": "New for this update (found Dec 20, 2026). Confirmed real and Howard-specific via UNCF's own annual-report coverage and Howard's inclusion among the 8 named partner HBCUs (3 Howard recipients named in a 2024 EA announcement). The most recently confirmed application window was Sept 15\u2013Oct 31, 2025 (already closed); an earlier cycle cited a Dec 21, 2023 deadline, so the annual window isn't consistent enough to project a confident 2026-2027 date \u2014 left null per the never-fabricate rule. If the Sept-Oct pattern held, a 2026 cycle may have already opened and closed before this round could catch it; check scholarships.uncf.org or ea.com/news/ea-madden-scholarship-studio-day for the current cycle and to confirm Finance (not just general Business) is an eligible major.",
+      "applyUrl": "https://scholarships.uncf.org",
+      "category": "howard-hbcu"
+    },
+    {
+      "id": "emerging-leaders-in-finance-howard",
+      "organization": "Emerging Leaders in Finance Scholarship (Howard University School of Business)",
+      "description": "A named scholarship fund listed directly on Howard University School of Business's own Department of Accounting scholarships page, alongside several other funds already tracked here (AltFinance, Wellington HBCU Scholars, AllianceBernstein HBCU Scholars). No eligibility criteria, award amount, or deadline were found in this round's searches \u2014 a thin but genuinely Howard-specific lead worth following up directly.",
+      "requirements": [
+        "Enrolled at Howard University School of Business (Finance likely qualifies, unconfirmed)",
+        "Specific GPA, class-year, and deadline criteria not published in search results",
+        "Likely administered through Howard's general scholarship application process \u2014 not independently confirmed"
+      ],
+      "deadline": null,
+      "deadlineNote": "New for this update (found Dec 20, 2026), via business.howard.edu/academic-departments/department-accounting/scholarships, which lists \"Emerging Leaders in Finance Scholarships\" by name among the department's scholarship offerings. No further detail (eligibility, amount, application process, deadline) was found on that page's search snippet or elsewhere this round. Contact Howard's Center for Accounting Education (caehusb@howard.edu) or the School of Business Office of Student Affairs (202-806-1663 / businessdean@howard.edu) to ask about eligibility and the application process \u2014 given the name, this could be one of the better major-specific matches on the whole tracker if confirmed open to Finance sophomores.",
+      "applyUrl": "https://business.howard.edu/academic-departments/department-accounting/scholarships",
       "category": "howard-hbcu"
     }
   ]
