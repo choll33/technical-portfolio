@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:07:00Z",
+  "generatedAt": "2026-12-29T10:07:00Z",
   "student": {
     "name": "Mason",
     "school": "Howard University",
@@ -1429,6 +1429,22 @@
       "deadlineNote": "New for this update (found Dec 23, 2026). Confirmed via Scholarships.com listing: applications accepted December 1–31, 2026, 11:59pm ET — this year's window closes in about 8 days. No prior-cycle data found to confirm whether this is a recurring annual December window, but the program (via HBCU Heroes) appears to be ongoing. Apply via the Scholarships.com listing before Dec 31; if this cycle is missed, check back around December 2027 for a possible next round.",
       "applyUrl": "https://www.scholarships.com/scholarships/george-lynch-power-forward-hbcu-scholarship",
       "category": "howard-hbcu"
+    },
+    {
+      "id": "cme-group-foundation-scholars",
+      "organization": "CME Group Foundation Scholars Program (via Scholarship America)",
+      "description": "A renewable scholarship of up to $20,000 over three years for first-generation college students from low-income backgrounds studying finance or computer science, open to rising sophomores, juniors, and seniors. Finance is explicitly a named eligible major and Mason's class year fits, but the award is contingent on first-generation and low-income status, which hasn't been confirmed for Mason.",
+      "requirements": [
+        "First-generation college student (neither parent completed a 4-year degree) — confirm this applies to Mason before investing time",
+        "Demonstrated financial need / low-income background",
+        "Studying finance or computer science (finance qualifies)",
+        "Rising sophomore, junior, or senior standing at a partner institution",
+        "Minimum GPA and full-time enrollment requirements per Scholarship America's listing"
+      ],
+      "deadline": null,
+      "deadlineNote": "New for this update (found Dec 29, 2026). The most recently confirmed cycle closed March 2, 2026 (via Scholarship America and CME Group's own site, which says the program will be available again for a future cycle); only one cycle's dates were found, not enough to confirm an annual pattern, so left as null rather than guess a 2027 date. Contingent on Mason being both first-generation and from a low-income background — confirm both before investing time, the same caveat as the already-tracked 1st-gen-college-scholarship-nj entry. Check scholarshipamerica.org/scholarship/cme-scholars/ or cmegroup.com periodically for the next open cycle.",
+      "applyUrl": "https://scholarshipamerica.org/scholarship/cme-scholars/",
+      "category": "finance-major"
     }
   ]
 }
