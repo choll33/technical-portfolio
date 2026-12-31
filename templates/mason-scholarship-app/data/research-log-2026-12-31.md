@@ -1,0 +1,37 @@
+# Scholarship Research for Mason — Update, December 31, 2026
+
+Follow-up to the December 30, 2026 research log. Tracker holds **94 entries** going into today. **Net result: no changes to `scholarships.json`.** `generatedAt` left at 2026-12-30T10:07:00Z since no scholarship data changed (per the standing rule to skip no-op data commits).
+
+## Urgent item re-confirmed: George Lynch Power Forward HBCU Scholarship deadline is TODAY
+
+- Re-checked via Scholarships.com: **deadline is December 31, 2026, 11:59pm ET — today.** $500 award, HBCU Heroes/NBRPA-sponsored, open to current HBCU undergraduates in any major, no athletic participation required. Entry (`george-lynch-power-forward-hbcu`) already carries the correct `2026-12-31` deadline, so no data edit was needed. This is the single most time-sensitive item on the whole tracker as of today's run — flagging again per yesterday's log's top priority. **Action needed from Mason today if he hasn't already applied.**
+- Source: [Scholarships.com listing](https://www.scholarships.com/scholarships/george-lynch-power-forward-hbcu-scholarship)
+
+## Deadline re-checks — no changes
+
+- **Goldman Sachs Scholarship for Excellence (SFE)** (`goldman-sachs-sfe`) — re-searched for an official 2027-cycle date. Same result as prior rounds: Baruch/Dartmouth/UConn/Bentley/Manhattan fellowship-advising pages still only describe the general Nov 1–Jan 1 style window with no new 2027-specific date from goldmansachs.com itself. No change — Jan 1, 2027 estimate stands. Sources: [Baruch](https://baruch.cuny.edu/fellowships/pages/goldmansachsscholarshipforexcellence.html), [Dartmouth](https://students.dartmouth.edu/fellowship-advising/node/2416), [UConn](https://www.business.uconn.edu/?p=440).
+- **100 Black Men of America — National Scholarship Program** (`100-black-men`) — searched for a confirmed 2027 (2026-2027 cycle) deadline. Only found a 2025-2026 cycle Jotform reference (Feb 28, 2025) and third-party estimates ("usually February," Scholarships360 projecting a Jan 2026 opening). No official 2027-cycle date surfaced from 100blackmen.org itself. Left as `null` deadline — no change. Source: [100 Black Men National Scholarship Program](https://100blackmen.org/four-for-the-future/education/national-scholarship-program/).
+- **MUFG Union Bank Scholarship Program (via UNCF)** (`mufg-union-bank-scholarship-uncf`) — re-surfaced with the same Jan 13, 2027 submission deadline already on file, though one aggregator page also labels the listing "Closed." Treated as the same already-tracked program; no change made pending clearer confirmation.
+
+## New-scholarship sweep across all four priority tiers — no new fits found
+
+- **Howard/HBCU tier**: Searched for new Howard University School of Business scholarship announcements. Surfaced only already-tracked funds (Walker's Legacy — already ruled out, entrepreneurship/business-owner requirement; Nature's Bounty — already tracked as `howard-natures-bounty-scholarship`; general Endowed Scholarships page — already tracked as `howard-business-endowed`). Nothing new.
+- **Black/African-American finance-business tier**: Searched broadly for new Black-student finance/banking scholarships open to sophomores/juniors. Surfaced: Gregory Ledford Endowed Scholarship (UVA Commerce-only — already on standing ruled-out list), Franklin Park Scholarship Program (already tracked/ruled out), MUFG Union Bank (already tracked, see above). One new candidate evaluated and **ruled out**: **Joseph F. Boardman Jr. Excellence in Banking Scholarship** (University of Southern Mississippi) — restricted to students enrolled at USM; not transferable to a Howard student. Not added.
+- **NJ-resident tier**: Searched for new NJ scholarships for finance/business sophomores/juniors. Surfaced only NJCPA College Scholarship (already ruled out — accounting-major only, not finance) and the Richard D. and Emma Lash Martin Endowed Scholarship (already ruled out — tied to a North Carolina institution). Nothing new.
+- **National finance/business/general tiers**: No new candidates surfaced beyond already-tracked or already-ruled-out programs.
+
+## Ruled-out list — adding Joseph F. Boardman Jr. Excellence in Banking Scholarship
+
+Full carried-forward roster from the Dec 30 log stands unchanged (UNCF General Scholarship, NJCPA Scholarship Foundation, PSEG STEM/business scholarships, NJ Utilities Association, Toigo Foundation, Jackie Robinson Foundation, Jack and Jill Foundation, Prudential Emerging Visionaries, Coca-Cola/Elks/Ron Brown, NSBE, Zelle Community Development & Entrepreneurship, NJ EOF, Walker's Legacy, NJ STARS/STARS II, NJ BEST, Baker Tilly/Now for Tomorrow, Jack Kent Cooke Transfer, Morgan Stanley HBCU Scholars Program, Girls Who Invest, AFWA Undergraduate Scholarship, Goldwater Scholarship, TMCF NRG, Rowan Opportunity Program, Franklin Park Scholarship Program, Gregory Ledford/UVA, Jason Mark Roberts/North Florida, Richard D. and Emma Lash Martin/NCCU, Sands Scholars, TCNJ finance-department scholarship, Ron and Denise Stumpo/ECU-only, Huston-Tillotson Moody Final Mile, Jihoon Rim Scholarship, Dr. Omega Logan Silva Scholarship, TEI Baltimore-Washington Chapter Scholarship, Alper Skyland Scholarship (TMCF, non-business majors only), Future of STEM Scholars Initiative/FOSSI, Udall Scholarship, USDA/1890 National Scholars Program, PCPS George Willie Ethnically Diverse Student Internship & Scholarship Program, New Jersey World Trade Center Scholarship, DeShields Foundation for Literacy and Finance Scholarship), plus, newly ruled out today:
+
+- **Joseph F. Boardman Jr. Excellence in Banking Scholarship** — restricted to students enrolled at the University of Southern Mississippi. Not a fit for a Howard student.
+
+## Network note
+
+Consistent with every prior session, `uncf.org`/`scholarships.uncf.org`, most `tmcf.org` subpages beyond what search snippets surface, `bold.org`, `goldmansachs.com`, and most `howard.edu`/`business.howard.edu` subdomains remain unreachable via direct WebFetch — all findings above came from WebSearch snippets and third-party aggregators only.
+
+## Summary
+
+- **Net change**: 94 entries → 94 entries. No additions, no removals, no deadline-field edits. `generatedAt` unchanged (no data commit made today — only this research log).
+- **Most time-sensitive items**: `george-lynch-power-forward-hbcu` (**Dec 31, 2026 — due today, confirm Mason has applied**), `goldman-sachs-sfe` (Jan 1, 2027 est.), `tmcf-enterprise-access-hbcu` / `tmcf-molsoncoors` (Jan 8, 2027), `jpmc-fellowship` (Jan 12, 2027 est.), `mufg-union-bank-scholarship-uncf` (Jan 13, 2027, lower confidence), and the Jan 15, 2027 cluster (`central-nj-mensa-scholarship`, `pg-general-scholarship`, `donald-katz-cnjm-scholarship`, `mlt-career-prep`).
+- **Priority leads for a future round**: (1) Confirm Mason's George Lynch application status — deadline was today. (2) Confirm Mason's Goldman Sachs SFE application status. (3) Try a direct fetch of Howard's "External Scholarship Resource List" PDF (financialservices.howard.edu) if howard.edu becomes reachable — still unexplored. (4) Confirm whether Mason is first-generation/low-income to resolve the standing caveat on `1st-gen-college-scholarship-nj` and unlock `cme-group-foundation-scholars`. (5) "Emerging Leaders in Finance Scholarship" (Howard) still needs a direct email to HUSB-Accounting@Howard.edu; not resolvable by search alone. (6) Watch the Jan 1–15, 2027 deadline cluster close out over the next two weeks and confirm each as expected.
