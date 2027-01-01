@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:07:00Z",
+  "generatedAt": "2027-01-01T10:09:54Z",
   "student": {
     "name": "Mason",
     "school": "Howard University",
@@ -1425,8 +1425,8 @@
         "Minimum 2.5 GPA \u2014 Mason's 3.7 clears this comfortably",
         "Short application covering career goal, next step, and how the award would help"
       ],
-      "deadline": "2026-12-31",
-      "deadlineNote": "New for this update (found Dec 23, 2026). Confirmed via Scholarships.com listing: applications accepted December 1\u201331, 2026, 11:59pm ET \u2014 this year's window closes in about 8 days. No prior-cycle data found to confirm whether this is a recurring annual December window, but the program (via HBCU Heroes) appears to be ongoing. Apply via the Scholarships.com listing before Dec 31; if this cycle is missed, check back around December 2027 for a possible next round.",
+      "deadline": null,
+      "deadlineNote": "Updated Jan 1, 2027: the Dec 1\u201331, 2026, 11:59pm ET window has now closed. Searched again for prior-cycle history to establish a recurring pattern (tried to confirm an NBRPA/HBCU Heroes link and past years' dates) but found none \u2014 the only source is the Scholarships.com listing for this single cycle, with no 2024/2025 precedent located. Per the no-fabricated-pattern rule, deadline is set to null rather than guessing a December 2027 date. Recheck the Scholarships.com listing (or HBCU Heroes directly) in fall 2027 for a possible next cycle.",
       "applyUrl": "https://www.scholarships.com/scholarships/george-lynch-power-forward-hbcu-scholarship",
       "category": "howard-hbcu"
     },
